@@ -1,6 +1,6 @@
 cask "exit" do
-  version "0.4.2"
-  sha256 "b65a4c69b63c57c0a26bbdddad681abc8a32c473ff49a66861dac9eda9cafd7a"
+  version "0.4.3"
+  sha256 "c23bc58938283bf7097060ca6f554507ed9f533999ea61c0ac5cbd8eeffedc53"
 
   url "https://github.com/kadaliao/exit/releases/download/v#{version}/Exit-#{version}.dmg"
   name "Exit"
