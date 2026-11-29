@@ -1,9 +1,9 @@
 cask "open-super-agent" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.29.2"
-  sha256 arm:   "c842f8c8c538f7d9a7193dc79e33d90ee5feb0298d6f9a35a7ad815949da3907",
-         intel: "e839cc54a3ca5d6d2602c97f772c50317b91e1941128fedd149c9c606a79b53e"
+  version "0.29.3"
+  sha256 arm:   "f06ed442df52993a3408eec4a5e01b84ce79225f704c7257c9a296f9909f1194",
+         intel: "8cc7b53f1ed883e4a0aebae08b6f5663f32d8b0b54a1b971d97f47a1d2a995d7"
 
   url "https://github.com/kadaliao/open-super-agent/releases/download/v#{version}/OpenSuperAgent-#{version}-#{arch}.dmg"
   name "Open Super Agent"
