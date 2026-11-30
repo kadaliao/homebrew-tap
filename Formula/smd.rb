@@ -1,8 +1,8 @@
 class Smd < Formula
   desc "SuckMyDisk 的命令行：看空间被谁占了、按预选清理，可输出 JSON"
   homepage "https://github.com/kadaliao/suck-my-disk"
-  url "https://github.com/kadaliao/suck-my-disk/releases/download/v0.10.1/smd-0.10.1-macos.zip"
-  sha256 "3459533c83ddf07a8305a48b1339e102ffab463f6c32a556749868456a30a582"
+  url "https://github.com/kadaliao/suck-my-disk/releases/download/v0.10.2/smd-0.10.2-macos.zip"
+  sha256 "6edf52d2ab35bc946fc5f674123f22a07168564c8be2f5c9a43c3a4959f51e86"
   license "MIT"
 
   livecheck do
