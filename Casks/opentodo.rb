@@ -1,6 +1,6 @@
 cask "opentodo" do
-  version "0.7.2"
-  sha256 "c6796c5a6f461bcd058112e8d1d5e8b56a6ef69b0cb7a48082550dbe2c4e0983"
+  version "0.7.3"
+  sha256 "4f57b3dc5ae98922e144d1abbbc636d5d47292dfb9ce2c354603b349341f7bc8"
 
   url "https://github.com/kadaliao/opentodo/releases/download/v#{version}/OpenTodo-#{version}.dmg"
   name "OpenTodo"
