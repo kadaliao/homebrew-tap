@@ -5,7 +5,7 @@ brew install kadaliao/tap/sessift
 brew install kadaliao/tap/tizi
 brew install kadaliao/tap/smd
 brew install kadaliao/tap/ocu
-brew install kadaliao/tap/open-agent-docs
+brew install kadaliao/tap/open-agent-artifacts
 brew install --cask kadaliao/tap/open-super-agent
 brew install --cask kadaliao/tap/tizi-desktop
 brew install --cask kadaliao/tap/suck-my-disk
@@ -24,7 +24,7 @@ brew install --cask kadaliao/tap/opentodo
 | [tizi](https://github.com/kadaliao/Tizi) | Formula | 填好机场订阅就能用的代理工具：国内直连、海外走代理。这里装的是终端版和命令行（macOS；Linux 只有 x86_64，支持 Ubuntu 22.04 / 24.04） |
 | [smd](https://github.com/kadaliao/suck-my-disk) | Formula | SuckMyDisk 的命令行（不装 App 时用；App 里已经自带）：看空间被谁占了、按预选清理，可输出 JSON 给脚本和编程助手（macOS 26 起，Apple Silicon 和 Intel 通用） |
 | [ocu](https://github.com/kadaliao/open-computer-use) | Formula | open-computer-use：让 AI agent 通过辅助功能树操作 macOS 应用，带命令行、MCP 服务和内置 agent（只有 Apple Silicon） |
-| [open-agent-docs](https://github.com/kadaliao/open-agent-docs) | Formula | 人和 AI Agent 一起写的文档服务器：Agent 经 MCP 读写页面、回评论，人在浏览器里编辑；`brew services start open-agent-docs` 当服务跑（macOS 11 起；Linux 要 glibc 2.34 起，即 Ubuntu 22.04+、Debian 12+、RHEL 9+；arm64 和 x86_64 都有） |
+| [open-agent-artifacts](https://github.com/kadaliao/open-agent-artifacts) | Formula | Open Agent Artifacts（原名 Open Agent Docs）：团队和 AI agent 共用的作品库，agent 经 MCP 发布网页、文档、数据库，人在浏览器里看、改、评论；`brew services start open-agent-artifacts` 当服务跑（macOS 11 起；Linux 要 glibc 2.34 起，即 Ubuntu 22.04+、Debian 12+、RHEL 9+；arm64 和 x86_64 都有） |
 | [open-super-agent](https://github.com/kadaliao/open-super-agent) | Cask | 可以自己部署的常驻 AI 队友，这里装的是 macOS 桌面 App（Apple Silicon 和 Intel 都有，macOS 12 起） |
 | [tizi-desktop](https://github.com/kadaliao/Tizi) | Cask | Tizi 的 macOS 桌面版，自带终端版（Apple Silicon 和 Intel 都有，macOS 13 起） |
 | [suck-my-disk](https://github.com/kadaliao/suck-my-disk) | Cask | SuckMyDisk：认得出项目、渲染帧、开发缓存、本地模型和应用的磁盘空间工具，告诉你哪些可以放心删，自带命令行 smd（macOS 26 起，Apple Silicon 和 Intel 通用） |
@@ -36,7 +36,7 @@ brew install --cask kadaliao/tap/opentodo
 | [exit](https://github.com/kadaliao/exit) | Cask | Exit：窗口关闭、退出、打开、最小化时在原地播放 GPU 动画，14 个内置特效，每个特效是一个可以直接改的 Metal 文件，也能一句话让 Claude 生成（macOS 14 起，Apple Silicon 和 Intel 通用） |
 | [opentodo](https://github.com/kadaliao/opentodo) | Cask | OpenTodo：开源的多端待办清单，清单、看板、时间线、日历、专注和习惯都有，带桌面小组件；登录后和 iPhone、其他电脑同步，同步服务可以自己部署（macOS 26 起，Apple Silicon 和 Intel 通用） |
 
-升级：`brew upgrade sessift tizi smd ocu open-agent-docs quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
+升级：`brew upgrade sessift tizi smd ocu open-agent-artifacts quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
 
 卸载桌面 App 时连数据一起删：
 
