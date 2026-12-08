@@ -11,23 +11,23 @@ class OpenAgentArtifacts < Formula
   # 发布页的压缩包里是一个目录，二进制在里面（网页已经打进二进制）。
   on_macos do
     on_arm do
-      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.0/open-agent-artifacts-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6942023c2c3d68b45c94f221472dc9bb5bd8271ddd1242575796e4e230279bed"
+      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.1/open-agent-artifacts-v0.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "6cbed3f37d429c78bd19c38f9ee379986b9b45b05eb0bfe5e486b6de9228d241"
     end
     on_intel do
-      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.0/open-agent-artifacts-v0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "88f5c212cd602acbd6397d686df94a2fb82ff4a14f2f77a31bb567ab0c43dd88"
+      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.1/open-agent-artifacts-v0.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7bcd4c12008018d12b0a5d0f203a86cb57ade00eada212fc6740546b5ab3fb6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.0/open-agent-artifacts-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "155cf6ac43d1bfb90236fc8387735fb870f5e9bfdf0faa945765aabe82b804ca"
+      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.1/open-agent-artifacts-v0.5.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "167f8d1d8a3075ad87067e6d2a2fa2a7297e30e3dac81d7769cefd52659a32e8"
     end
     on_intel do
-      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.0/open-agent-artifacts-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4579a899213e3ffe4f2d4149cc00fa310e5f3ea22972c349800771d139b39d48"
+      url "https://github.com/kadaliao/open-agent-artifacts/releases/download/v0.5.1/open-agent-artifacts-v0.5.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "118eb87bab0c9872a75bbfedda0a30bfcee08a65f1913551a14aae17eead537a"
     end
   end
 
