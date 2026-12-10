@@ -1,6 +1,6 @@
 cask "sessift-gui" do
-  version "0.6.0"
-  sha256 "1dcb13208f57da6fda3acfc0e7453b0150734cd6a89770e65b67f5aa4b8e0368"
+  version "0.6.1"
+  sha256 "918ba109f235c7ae09ee11ea4c364f33bafe0f47bb5cdb4c2f8deea6eb276ba5"
 
   url "https://github.com/kadaliao/sessift/releases/download/v#{version}/Sessift-#{version}.dmg"
   name "Sessift"
