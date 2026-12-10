@@ -16,6 +16,7 @@ brew install --cask kadaliao/tap/quickedit
 brew install --cask kadaliao/tap/notchfax
 brew install --cask kadaliao/tap/exit
 brew install --cask kadaliao/tap/opentodo
+brew install --cask kadaliao/tap/sessift-gui
 ```
 
 | 名称 | 类型 | 说明 |
@@ -35,8 +36,9 @@ brew install --cask kadaliao/tap/opentodo
 | [notchfax](https://github.com/kadaliao/notchfax) | Cask | Notchfax：把刘海当出纸口的小机器，印那年今日的照片、拍大头贴、给随机的陌生人发匿名传真，带 `notchfax` 命令从终端打印（macOS 14 起，Apple Silicon 和 Intel 通用） |
 | [exit](https://github.com/kadaliao/exit) | Cask | Exit：窗口关闭、退出、打开、最小化时在原地播放 GPU 动画，14 个内置特效，每个特效是一个可以直接改的 Metal 文件，也能一句话让 Claude 生成（macOS 14 起，Apple Silicon 和 Intel 通用） |
 | [opentodo](https://github.com/kadaliao/opentodo) | Cask | OpenTodo：开源的多端待办清单，清单、看板、时间线、日历、专注和习惯都有，带桌面小组件；登录后和 iPhone、其他电脑同步，同步服务可以自己部署（macOS 26 起，Apple Silicon 和 Intel 通用） |
+| [sessift-gui](https://github.com/kadaliao/sessift) | Cask | Sessift：sessift 的桌面窗口，浏览多台机器上的 AI 编程助手会话，工具调用折叠成一行、图片直接显示；会连同命令行 sessift 一起装上（macOS 11 起，只有 Apple Silicon） |
 
-升级：`brew upgrade sessift tizi smd ocu open-agent-artifacts quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
+升级：`brew upgrade sessift sessift-gui tizi smd ocu open-agent-artifacts quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
 
 卸载桌面 App 时连数据一起删：
 
@@ -50,6 +52,7 @@ brew install --cask kadaliao/tap/opentodo
 - `brew uninstall --cask --zap notchfax`：会删掉 `~/Library/Application Support/Notchfax`（传真身份、线路和收到的传真）和设置。再装回来就是一个新的匿名身份。
 - `brew uninstall --cask --zap exit`：会删掉 `~/Library/Application Support/Exit`（包括你自己写的和 AI 生成的特效）和设置。
 - `brew uninstall --cask --zap opentodo`：会删掉 `~/Library/Group Containers/HMDAVG9B8J.group.com.liaoxingyi.opentodo`（本机的任务数据库）和应用、小组件、分享扩展的沙盒容器。登录同步过的任务服务器上还有，再装回来登录就回来了；没登录过的就没了。
+- `brew uninstall --cask --zap sessift-gui`：只删窗口自己的状态（`~/Library/Application Support/sessift`）。`~/.sessift` 是和命令行共用的配置和索引，留着；命令行要另外 `brew uninstall sessift`。
 
 ## 版本追踪
 
