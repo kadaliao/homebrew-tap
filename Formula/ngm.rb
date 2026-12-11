@@ -2,7 +2,7 @@ class Ngm < Formula
   desc "用 React 和 CSS 写视频，在 GPU 上渲染，不用浏览器"
   homepage "https://github.com/kadaliao/ngm"
   url "https://github.com/kadaliao/ngm/releases/download/v0.1.0/ngm-v0.1.0-macos-arm64.tar.gz"
-  sha256 "bf39de785ea72f7b85abc8f52fb15ea932e93b06b1271f8c86feaca8016c8447"
+  sha256 "bbec6a4b88f722e5da018b7e7cd20569a8d088302ebcd83cdb5a6f5c6e2ddddf"
   # 源码是 MIT 或 Apache-2.0；程序静态链接了 x264（GPL-2.0-or-later），整体按 GPL 发布，
   # x264 的源码在同一个发布页上，各项许可见 NOTICE.md。
   license all_of: [
