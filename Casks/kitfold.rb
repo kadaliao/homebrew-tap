@@ -1,6 +1,6 @@
 cask "kitfold" do
-  version "0.6.0"
-  sha256 "d1c7ae92f7879733ce82d4d48a894c9d2bffaa9d5b21da338c123476ac3546bf"
+  version "0.6.1"
+  sha256 "adccc2eb07cd27ed1b0e51005a9c8821c0cf80f3b4ed28e77019ee9e9f30a888"
 
   url "https://github.com/kadaliao/kitfold/releases/download/v#{version}/Kitfold-#{version}.dmg"
   name "Kitfold"
