@@ -4,7 +4,7 @@
 brew install kadaliao/tap/sessift
 brew install kadaliao/tap/tizi
 brew install kadaliao/tap/smd
-brew install kadaliao/tap/ocu
+brew install kadaliao/tap/axline
 brew install kadaliao/tap/open-agent-artifacts
 brew install kadaliao/tap/ngm
 brew install --cask kadaliao/tap/open-super-agent
@@ -25,7 +25,7 @@ brew install --cask kadaliao/tap/sessift-gui
 | [sessift](https://github.com/kadaliao/sessift) | Formula | 搜索、浏览、恢复多台机器上的 AI 编程助手会话（目前只有 macOS Apple Silicon 的预编译版本） |
 | [tizi](https://github.com/kadaliao/Tizi) | Formula | 填好机场订阅就能用的代理工具：国内直连、海外走代理。这里装的是终端版和命令行（macOS；Linux 只有 x86_64，支持 Ubuntu 22.04 / 24.04） |
 | [smd](https://github.com/kadaliao/suck-my-disk) | Formula | SuckMyDisk 的命令行（不装 App 时用；App 里已经自带）：看空间被谁占了、按预选清理，可输出 JSON 给脚本和编程助手（macOS 26 起，Apple Silicon 和 Intel 通用） |
-| [ocu](https://github.com/kadaliao/open-computer-use) | Formula | open-computer-use：让 AI agent 通过辅助功能树操作 macOS 应用，带命令行、MCP 服务和内置 agent（只有 Apple Silicon） |
+| [axline](https://github.com/kadaliao/axline) | Formula | axline（原名 open-computer-use / ocu）：让 AI agent 通过辅助功能树操作 macOS 应用，带命令行、MCP 服务和内置 agent（只有 Apple Silicon） |
 | [open-agent-artifacts](https://github.com/kadaliao/open-agent-artifacts) | Formula | Open Agent Artifacts（原名 Open Agent Docs）：团队和 AI agent 共用的作品库，agent 经 MCP 发布网页、文档、数据库，人在浏览器里看、改、评论；`brew services start open-agent-artifacts` 当服务跑（macOS 11 起；Linux 要 glibc 2.34 起，即 Ubuntu 22.04+、Debian 12+、RHEL 9+；arm64 和 x86_64 都有） |
 | [ngm](https://github.com/kadaliao/ngm) | Formula | 用 React 和 CSS 写视频，在 GPU 上渲染，不用浏览器；用 Remotion 核心 API 写的视频也能渲染（只支持 macOS 26+ Apple Silicon） |
 | [open-super-agent](https://github.com/kadaliao/open-super-agent) | Cask | 可以自己部署的常驻 AI 队友，这里装的是 macOS 桌面 App（Apple Silicon 和 Intel 都有，macOS 12 起） |
@@ -40,7 +40,7 @@ brew install --cask kadaliao/tap/sessift-gui
 | [opentodo](https://github.com/kadaliao/opentodo) | Cask | OpenTodo：开源的多端待办清单，清单、看板、时间线、日历、专注和习惯都有，带桌面小组件；登录后和 iPhone、其他电脑同步，同步服务可以自己部署（macOS 26 起，Apple Silicon 和 Intel 通用） |
 | [sessift-gui](https://github.com/kadaliao/sessift) | Cask | Sessift：sessift 的桌面窗口，浏览多台机器上的 AI 编程助手会话，工具调用折叠成一行、图片直接显示；会连同命令行 sessift 一起装上（macOS 11 起，只有 Apple Silicon） |
 
-升级：`brew upgrade sessift sessift-gui tizi smd ocu open-agent-artifacts ngm quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
+升级：`brew upgrade sessift sessift-gui tizi smd axline open-agent-artifacts ngm quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
 
 卸载桌面 App 时连数据一起删：
 
