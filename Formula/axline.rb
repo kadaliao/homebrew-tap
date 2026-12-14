@@ -1,15 +1,24 @@
 class Axline < Formula
   desc "让 AI agent 通过辅助功能树操作 macOS 应用：命令行、MCP 服务和内置 agent"
   homepage "https://github.com/kadaliao/axline"
-  url "https://github.com/kadaliao/axline/releases/download/v0.8.0/axline-v0.8.0-macos-arm64.tar.gz"
-  sha256 "cfbaecdf1f7466e4d89f24472841d3cb02c0d67386834bf2727bfd9c1a5984bf"
   license "MIT"
 
-  depends_on arch: :arm64
-  depends_on :macos
+  # 每种芯片一个压缩包。url 写全版本号，scripts/bump.py 才能改它们，并按顺序给每个 url 重算下面的 sha256。
+  on_arm do
+    url "https://github.com/kadaliao/axline/releases/download/v0.9.0/axline-v0.9.0-macos-arm64.tar.gz"
+    sha256 "b4601dbe460b4904a1c1fbfa684762392247d14a2b9a8e268f7a0258c60f9e35"
+  end
+  on_intel do
+    url "https://github.com/kadaliao/axline/releases/download/v0.9.0/axline-v0.9.0-macos-x86_64.tar.gz"
+    sha256 "241c34770d9a1f84a1f1c975b13440ee498640eebc894f2e9add4ce4c843945d"
+  end
+
+  depends_on macos: :ventura
 
   def install
     # axline 在自己所在的目录里找 axline-mac，两个要放在一起。
+    # 压缩包里的两个文件已经做过 ad hoc 签名（release.sh 签好并校验）；brew 装公式不加隔离属性，也不改这两个文件，
+    # 所以不用像 install.sh 那样再签一次。
     libexec.install "axline", "axline-mac"
     bin.install_symlink libexec/"axline"
   end
@@ -27,6 +36,6 @@ class Axline < Formula
   end
 
   test do
-    assert_match "usage: axline run", shell_output(bin/"axline")
+    assert_match "axline #{version}", shell_output("#{bin}/axline --version")
   end
 end
