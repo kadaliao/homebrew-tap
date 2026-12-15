@@ -5,12 +5,12 @@ class Axline < Formula
 
   # 每种芯片一个压缩包。url 写全版本号，scripts/bump.py 才能改它们，并按顺序给每个 url 重算下面的 sha256。
   on_arm do
-    url "https://github.com/kadaliao/axline/releases/download/v0.9.0/axline-v0.9.0-macos-arm64.tar.gz"
-    sha256 "b4601dbe460b4904a1c1fbfa684762392247d14a2b9a8e268f7a0258c60f9e35"
+    url "https://github.com/kadaliao/axline/releases/download/v0.9.1/axline-v0.9.1-macos-arm64.tar.gz"
+    sha256 "1dd35e6832956df1abfe81b8fc785e7043a877a50222ae84c9cc69144ebb7f31"
   end
   on_intel do
-    url "https://github.com/kadaliao/axline/releases/download/v0.9.0/axline-v0.9.0-macos-x86_64.tar.gz"
-    sha256 "241c34770d9a1f84a1f1c975b13440ee498640eebc894f2e9add4ce4c843945d"
+    url "https://github.com/kadaliao/axline/releases/download/v0.9.1/axline-v0.9.1-macos-x86_64.tar.gz"
+    sha256 "5badde85acca365a10aaf56cc470ca4921d907371e83bc4d21b913bde239be65"
   end
 
   depends_on macos: :ventura
