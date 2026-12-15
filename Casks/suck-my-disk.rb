@@ -14,7 +14,7 @@ cask "suck-my-disk" do
 
   # 应用每天自己检查 GitHub Releases 并更新，brew upgrade 默认跳过。
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "SuckMyDisk.app"
   # 命令行 smd 在 App 里面，跟着 App 一起更新。

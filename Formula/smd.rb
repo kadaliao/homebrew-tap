@@ -10,7 +10,7 @@ class Smd < Formula
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   def install
     bin.install "smd"
