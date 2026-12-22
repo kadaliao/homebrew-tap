@@ -1,6 +1,6 @@
 cask "suck-my-disk" do
-  version "0.11.1"
-  sha256 "1dae0e952b62f91ede1615312a24a48738efd914ae7bfec6848ea1e796447406"
+  version "0.12.0"
+  sha256 "c372c00e5a4f77eee3b28302bf11910875236b97ee1d3bc92e1c6692be5a6008"
 
   url "https://github.com/kadaliao/suck-my-disk/releases/download/v#{version}/SuckMyDisk-#{version}.zip"
   name "SuckMyDisk"
