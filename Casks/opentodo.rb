@@ -12,6 +12,8 @@ cask "opentodo" do
     strategy :github_latest
   end
 
+  # 0.10.0 起应用每天自己检查 GitHub Releases 并更新，brew upgrade 默认跳过。
+  auto_updates true
   depends_on macos: :tahoe
 
   app "OpenTodo.app"
