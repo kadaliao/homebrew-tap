@@ -18,14 +18,6 @@ cask "quickedit" do
   app "QuickEdit.app"
   binary "#{appdir}/QuickEdit.app/Contents/Resources/qe"
 
-  # 应用只做了 ad-hoc 签名、没有 Apple 公证。去掉 Homebrew 加的隔离属性，
-  # 不用去「隐私与安全性」点「仍要打开」。
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/QuickEdit.app"],
-        writable_paths: ["{{appdir}}/QuickEdit.app"]
-  end
-
   uninstall quit: "com.kadaliao.quickedit"
 
   zap trash: [
