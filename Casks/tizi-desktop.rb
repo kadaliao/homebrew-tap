@@ -1,6 +1,6 @@
 cask "tizi-desktop" do
-  version "1.2.1"
-  sha256 "8888757de26d6e33e07ef57f3758e187c419a3dc33ddcc7973f62cb7043e31e7"
+  version "1.2.2"
+  sha256 "caac8dbf299943c22c72d6907cec0f3629ca1ce81c861109f2a5fc2e6c0f10a7"
 
   url "https://github.com/kadaliao/Tizi/releases/download/v#{version}/TiziDesktop-macos.zip"
   name "Tizi"
