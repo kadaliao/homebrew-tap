@@ -1,6 +1,6 @@
 cask "kaixinguo" do
-  version "0.12.0"
-  sha256 "76c8617e4126cb3a22a4065cff2f99aad102060637db905850baae76b72f6bce"
+  version "0.12.1"
+  sha256 "4ed7e35f1e76c0bfa7c4859e057c282832254073323989be0b92d96f03f298f4"
 
   url "https://github.com/kadaliao/kaixinguo/releases/download/v#{version}/kai-xin-guo-#{version}.dmg"
   name "开心果"
