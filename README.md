@@ -18,6 +18,7 @@ brew install --cask kadaliao/tap/notchfax
 brew install --cask kadaliao/tap/exit
 brew install --cask kadaliao/tap/opentodo
 brew install --cask kadaliao/tap/sessift-gui
+brew install --cask kadaliao/tap/kadaremote
 ```
 
 | 名称 | 类型 | 说明 |
@@ -39,8 +40,9 @@ brew install --cask kadaliao/tap/sessift-gui
 | [exit](https://github.com/kadaliao/exit) | Cask | Exit：窗口关闭、退出、打开、最小化时在原地播放 GPU 动画，14 个内置特效，每个特效是一个可以直接改的 Metal 文件，也能一句话让 Claude 生成（macOS 14 起，Apple Silicon 和 Intel 通用） |
 | [opentodo](https://github.com/kadaliao/opentodo) | Cask | OpenTodo：开源的多端待办清单，清单、看板、时间线、日历、专注和习惯都有，带桌面小组件；登录后和 iPhone、其他电脑同步，同步服务可以自己部署（macOS 26 起，Apple Silicon 和 Intel 通用） |
 | [sessift-gui](https://github.com/kadaliao/sessift) | Cask | Sessift：sessift 的桌面窗口，浏览多台机器上的 AI 编程助手会话，工具调用折叠成一行、图片直接显示；会连同命令行 sessift 一起装上（macOS 11 起，只有 Apple Silicon） |
+| [kadaremote](https://github.com/kadaliao/kadaremote) | Cask | KadaRemote：原生的远程桌面，用 iPhone、iPad 或另一台 Mac 控制 Mac，走 Tailscale 或局域网，没有账号和中转服务器（macOS 15 起，Apple Silicon 和 Intel 通用） |
 
-升级：`brew upgrade sessift sessift-gui tizi smd axline open-agent-artifacts ngm quickedit notchfax exit opentodo`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
+升级：`brew upgrade sessift sessift-gui tizi smd axline open-agent-artifacts ngm quickedit notchfax exit opentodo kadaremote`。其余桌面 App（open-super-agent、tizi-desktop、suck-my-disk、kitfold、kaixinguo、islander）自己会检查更新，`brew upgrade` 默认跳过它们，要用 brew 升级就加 `--greedy`。
 
 卸载桌面 App 时连数据一起删：
 
@@ -55,6 +57,7 @@ brew install --cask kadaliao/tap/sessift-gui
 - `brew uninstall --cask --zap exit`：会删掉 `~/Library/Application Support/Exit`（包括你自己写的和 AI 生成的特效）和设置。
 - `brew uninstall --cask --zap opentodo`：会删掉 `~/Library/Group Containers/HMDAVG9B8J.group.com.liaoxingyi.opentodo`（本机的任务数据库）和应用、小组件、分享扩展的沙盒容器。登录同步过的任务服务器上还有，再装回来登录就回来了；没登录过的就没了。
 - `brew uninstall --cask --zap sessift-gui`：只删窗口自己的状态（`~/Library/Application Support/sessift`）。`~/.sessift` 是和命令行共用的配置和索引，留着；命令行要另外 `brew uninstall sessift`。
+- `brew uninstall --cask --zap kadaremote`：会删掉 `~/Library/Application Support/KadaRemote`（这台 Mac 的身份密钥和已配对的设备）和设置。再装回来要重新配对。
 
 ## 版本追踪
 
