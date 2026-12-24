@@ -1,6 +1,6 @@
 cask "quickedit" do
-  version "0.6.1"
-  sha256 "31e0e3198dac9cb3c896b75c605ce94ba6849b0b51dc2f383f18ff59267acdfd"
+  version "0.7.0"
+  sha256 "4f0349670083115478627fb698c83cc42a6bfff04423de56af0fb5d1302f74e6"
 
   url "https://github.com/kadaliao/quickedit/releases/download/v#{version}/quickedit-#{version}-arm64.dmg"
   name "QuickEdit"
