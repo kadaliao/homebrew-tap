@@ -1,6 +1,6 @@
 cask "notchfax" do
-  version "0.4.0"
-  sha256 "5859c03ee16a45da03f49ec066843b12e2532f85fa6b454a1b76a823a81a7718"
+  version "0.5.0"
+  sha256 "ad14fc7215e1b0c7711f92bc24f2f533947872c456966c8afc25fe496947ed6c"
 
   url "https://github.com/kadaliao/notchfax/releases/download/v#{version}/Notchfax-#{version}.dmg"
   name "Notchfax"
