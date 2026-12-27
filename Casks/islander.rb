@@ -1,6 +1,6 @@
 cask "islander" do
-  version "0.2.11"
-  sha256 "0d6b40df910034654fa245efbc8352752a518f08cbe3b291b56d06a7ae0c8740"
+  version "0.3.0"
+  sha256 "e294f66491bad1f9555788f5a58c21359b0c3164908b335fe1e777bb5391e0ce"
 
   url "https://github.com/kadaliao/islander/releases/download/v#{version}/Islander-#{version}.zip"
   name "Islander"
