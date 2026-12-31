@@ -1,6 +1,6 @@
 cask "kadaremote" do
-  version "0.5.0"
-  sha256 "6241fccb73ae1fb2af8f0b5bfbdfafe00844390c1466dff09af696acd7b15166"
+  version "0.5.1"
+  sha256 "d6962341842161b92080aa6fe6e47b0d9115770faacade35d9f2c8cfb6034a95"
 
   url "https://github.com/kadaliao/kadaremote/releases/download/v#{version}/KadaRemote-#{version}.dmg"
   name "KadaRemote"
